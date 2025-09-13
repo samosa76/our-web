@@ -1,0 +1,35 @@
+.container_navbar {
+    height: 100px;
+    background-color: grey;
+    justify-content: space-between;
+    padding: 16px;
+}
+
+.flex_center {
+    display: flex;
+    align-items: center;
+}
+
+.circle_logo {
+    width: 60px;
+    height: 60px;
+    background-color: chartreuse;
+    border-radius: 60px;
+}
+
+.nav_menus > ul {
+    list-style-type: none;
+    gap: 16px;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+
+.text_link{
+    text-decoration: none;
+    color: inherit;
+}
+
+.text_link > li:hover {
+    color: rgb(88, 70, 70);
+}

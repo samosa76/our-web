@@ -1,0 +1,23 @@
+
+
+.flex_center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn_next {
+    margin-top: 16px;
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 16px;
+    color: white;
+    cursor: pointer;
+}
+
+.link {
+    text-decoration: none;
+    color: inherit;
+}
+
